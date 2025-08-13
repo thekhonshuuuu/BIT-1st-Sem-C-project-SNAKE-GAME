@@ -1,0 +1,129 @@
+id,topic,difficulty,question,A,B,C,D,correct
+1,Physics,1,"SI unit of force is",Newton,Joule,Watt,Pascal,A
+2,Physics,1,"Speed equals",Distance over Time,Time over Distance,Mass over Time,Force over Area,A
+3,Physics,1,"Which is a vector quantity",Speed,Distance,Velocity,Energy,C
+4,Physics,1,"Unit of frequency",Hertz,Newton,Volt,Gray,A
+5,Physics,1,"Lens that converges light",Concave,Convex,Planar,Cylindrical,B
+6,Physics,2,"Acceleration due to gravity on Earth is about",1.6 m per s^2,3.7 m per s^2,9.8 m per s^2,24.8 m per s^2,C
+7,Physics,2,"Work equals",Force x Distance,Mass x Velocity,Power x Time,Energy over Time,A
+8,Physics,2,"Power is the rate of doing",Mass,Work,Pressure,Heat,B
+9,Physics,2,"Density equals",Mass over Volume,Volume over Mass,Mass times Volume,Mass minus Volume,A
+10,Physics,2,"Pressure equals",Force over Area,Area over Force,Energy over Area,Force times Area,A
+11,Physics,3,"Ohm law V equals",I x R,V x I,I over R,R over I,A
+12,Physics,3,"Momentum equals",m x a,m x v,v over a,F x t,B
+13,Physics,3,"Wave speed v equals",lambda times f,lambda over f,f over lambda,lambda plus f,A
+14,Physics,3,"Capacitance unit",Tesla,Farad,Henry,Weber,B
+15,Physics,3,"Kinetic energy equals",0.5 x m x v^2,m x g x h,m x c^2,p x v,A
+16,Physics,1,"Unit of electric current",Volt,Ampere,Ohm,Coulomb,B
+17,Physics,2,"Terminal velocity occurs when",Gravity is zero,Air resistance is zero,Net force is zero,Mass is zero,C
+18,Physics,2,"Hooke law F equals",k x x,x over k,k over x,k x x^2,A
+19,Physics,2,"Thermal conduction is best in",Gases,Vacuum,Liquids,Metals,D
+20,Physics,3,"Refractive index n equals",c over v,v over c,lambda over nu,nu over lambda,A
+21,Physics,3,"Magnetic flux unit",Weber,Tesla,Gauss,Ampere,A
+22,Physics,3,"Photoelectric effect shows light behaves as",Wave,Particle,Both,None,B
+23,Physics,2,"Ideal gas relation P V equals",n R T,n R over T,R T over n,P over T,A
+24,Physics,2,"Doppler effect relates to change in",Amplitude,Frequency,Phase,Speed,B
+25,Physics,3,"Lorentz factor gamma equals",1 over sqrt(1 - v^2 over c^2),sqrt(1 - v^2 over c^2),1 - v^2 over c^2,1 + v^2 over c^2,A
+26,Physics,1,"Scalar quantity example",Velocity,Displacement,Speed,Force,C
+27,Physics,2,"Centripetal force direction is",Outward,Inward,Tangent,Upward,B
+28,Physics,2,"Specific heat is the heat needed to raise",1 kg by 1 deg C,1 g by 10 deg C,10 kg by 1 deg C,1 kg by 10 deg C,A
+29,Physics,3,"De Broglie wavelength equals",h over p,p times c,h times c,m x c^2,A
+30,Physics,3,"Relativity energy relation E equals",m x c^2,m x a,0.5 x m x v^2,m x g,B
+31,Physics,2,"Electrical power equals",V x I,V over I,I over R,R over I,A
+32,Physics,1,"Unit of energy",Joule,Newton,Pascal,Watt,A
+33,Chemistry,1,"Atomic number equals number of",Protons,Neutrons,Electrons,Nucleons,A
+34,Chemistry,1,"H2O is",Hydrogen,Oxygen,Water,Hydroxide,C
+35,Chemistry,1,"pH less than 7 indicates",Neutral,Acidic,Basic,Buffer,B
+36,Chemistry,1,"Common salt formula",NaCl,KCl,CaCl2,Na2CO3,A
+37,Chemistry,2,"Avogadro number approx",6.02e23,3.14e7,9.81e2,1.60e-19,A
+38,Chemistry,2,"Ionic bond forms by",Sharing electrons,Transferring electrons,Sharing protons,Transferring neutrons,B
+39,Chemistry,2,"Oxidation is",Gain of electrons,Loss of electrons,Gain of protons,Loss of neutrons,B
+40,Chemistry,2,"Isotopes differ in number of",Protons,Neutrons,Electrons,Orbitals,B
+41,Chemistry,2,"Molarity units",mol per kg,kg per mol,mol per L,L per mol,C
+42,Chemistry,2,"Metal plus acid gives",Salt plus Water,Salt plus H2,Oxide plus Water,Base plus H2,B
+43,Chemistry,3,"Ideal gas equation is",P V equals n R T,P V equals k T,P over T equals n R,V equals n R T,A
+44,Chemistry,3,"Catalyst effect on activation energy",Increases,Decreases,No change,Eliminates,B
+45,Chemistry,3,"Hybridization in CH4",sp,sp2,sp3,dsp3,C
+46,Chemistry,3,"pOH of 1e-3 M NaOH equals",3,7,11,14,A
+47,Chemistry,3,"Buffer resists changes in",Temperature,Color,pH,Pressure,C
+48,Chemistry,1,"NaOH is a",Acid,Base,Salt,Oxide,B
+49,Chemistry,1,"CO2 is a",Element,Compound,Mixture,Allotrope,B
+50,Chemistry,2,"Electronegativity is highest in",Na,Cl,F,Li,C
+51,Chemistry,2,"Order of acidity strongest to weakest",HCl then CH3COOH then H2O,H2O then HCl then CH3COOH,CH3COOH then HCl then H2O,H2O then CH3COOH then HCl,A
+52,Chemistry,2,"s block elements are",Groups 1 and 2,Groups 3 to 12,Groups 13 to 18,Lanthanoids,A
+53,Chemistry,3,"Rate law depends on the",Stoichiometry,Mechanism,Products,Catalyst,B
+54,Chemistry,3,"Enzyme is a",Lipid,Carbohydrate,Protein,Nucleic acid,C
+55,Chemistry,3,"Aromaticity follows",Markovnikov,Huckel 4n plus 2,Zaitsev,Saytzeff,B
+56,Chemistry,2,"Osmosis is movement of",Solute,Solvent,Gases,Ions,B
+57,Chemistry,3,"Gibbs free energy negative implies",Non spontaneous,At equilibrium,Spontaneous,Impossible,C
+58,Chemistry,1,"Strong acid example",HCl,NaOH,CH3COOH,NH3,A
+59,Chemistry,2,"Solubility of gases increases with",Higher temperature,Lower pressure,Lower temperature,Stirring,C
+60,Chemistry,3,"Order of reaction is found from",Balanced equation,Experimental data,Products,Coefficients,B
+61,Computer Science,1,"Binary of 5 is",101,100,111,011,A
+62,Computer Science,1,"RAM is",Non volatile,Secondary storage,Volatile,Optical,C
+63,Computer Science,1,"High level language example",Assembly,Machine,C,C++,C
+64,Computer Science,1,"OS stands for",Open Software,Operating System,Office Suite,Online Server,B
+65,Computer Science,1,"1 KB equals",1000 bytes,1024 bytes,512 bytes,2048 bytes,B
+66,Computer Science,2,"Big O of binary search",O(n),O(log n),O(n log n),O(1),B
+67,Computer Science,2,"Stack follows",FIFO,LIFO,LILO,FILO,B
+68,Computer Science,2,"Queue follows",LIFO,FIFO,FILO,LILO,B
+69,Computer Science,2,"Database language",HTML,SQL,HTTP,CSS,B
+70,Computer Science,2,"Pointer stores a",Address,Value,Type,Size,A
+71,Computer Science,3,"TCP stands for",Transfer Control Protocol,Transmission Control Protocol,Transport Connection Protocol,Transient Control Protocol,B
+72,Computer Science,3,"Hash table average lookup",O(n),O(log n),O(1),O(n log n),C
+73,Computer Science,3,"DFS typically uses a",Queue,Stack,Array,Heap,B
+74,Computer Science,3,"Process isolation is handled by",Compiler,Linker,Operating System,DBMS,C
+75,Computer Science,3,"ACID in databases A means",Atomicity,Availability,Allocation,Access,A
+76,Computer Science,2,"IPv4 address length",16 bits,32 bits,64 bits,128 bits,B
+77,Computer Science,2,"Relational key uniquely identifies a",Table,Row,Column,Schema,B
+78,Computer Science,2,"Git command to stage changes",git add,git push,git pull,git init,A
+79,Computer Science,1,"Boolean AND of 1 and 0",1,0,Undefined,2,B
+80,Computer Science,3,"Round robin scheduling uses",Priority,Time quantum,Deadline,Weight,B
+81,Computer Science,2,"HTTP method for data retrieval",POST,GET,PUT,DELETE,B
+82,Computer Science,1,"Bit equals",4 bytes,8 bits,1 or 0,2 bytes,C
+83,Computer Science,2,"Primary index in DB speeds up",Inserts,Updates,Search,Deletes,C
+84,Computer Science,2,"Heap is a",Tree,Graph,Array,List,A
+85,Computer Science,3,"Deadlock requires",Mutual exclusion only,Hold and wait only,All four conditions,No condition,C
+86,Computer Science,1,"ASCII stands for",American Standard Code for Information Interchange,Advanced System Code Interface,Average Standard Code Index,American System Code Info,A
+87,Computer Science,2,"Stable sort example",Quick sort,Merge sort,Heap sort,Selection sort,B
+88,Computer Science,2," REST stands for",Representational State Transfer,Remote Execution State Transfer,Resource Exchange Simple Transfer,Represent State Transport,A
+89,Computer Science,3,"Public key crypto example",AES,RSA,DES,RC4,B
+90,Computer Science,3,"Normalized database reduces",Speed,Redundancy,Indexes,Keys,B
+91,Accounting,1,"Assets equal Liabilities plus",Revenue,Capital Equity,Expense,Profit,B
+92,Accounting,1,"Which is a liability",Cash,Accounts Payable,Equipment,Inventory,B
+93,Accounting,1,"Revenue is recorded when",Cash received,Order placed,Earned,Invoice drafted,C
+94,Accounting,1,"Which is an expense",Sales,Utilities,Capital,Accounts Receivable,B
+95,Accounting,2,"Depreciation is",Increase in asset,Allocation of asset cost,Market value,Cash inflow,B
+96,Accounting,2,"Double entry means",One sided,Two accounts affected,Three accounts,No accounts,B
+97,Accounting,2,"Profit equals Revenue minus",Assets,Liabilities,Expenses,Equity,C
+98,Accounting,2,"Journal to Ledger is",Posting,Closing,Trial balance,Auditing,A
+99,Accounting,2,"Trial balance checks",Arithmetic accuracy,Legality,Taxes,Inventory,A
+100,Accounting,2,"Accrued expense is a",Asset,Liability,Revenue,Equity,B
+101,Accounting,3,"Accrual basis recognizes",When cash moves,When earned or incurred,On invoice date,At year end,B
+102,Accounting,3,"Contra asset example",Accounts Payable,Accumulated Depreciation,Inventory,Notes Payable,B
+103,Accounting,3,"Balance sheet shows",Period flows,At a point in time,Owner drawings,Only profit,B
+104,Accounting,3,"Matching principle pairs",Assets with liabilities,Revenue with expenses,Cash with revenue,Assets with equity,B
+105,Accounting,3,"Impairment is",Increase in value,Permanent decline,Temporary decline,Tax shield,B
+106,Accounting,1,"Cash is an",Asset,Liability,Expense,Revenue,A
+107,Accounting,1,"Inventory is an",Revenue,Expense,Asset,Liability,C
+108,Accounting,2,"FIFO assumes",Newest sold first,Oldest sold first,Random,Highest cost first,B
+109,Accounting,2,"Credit sale increases",Cash,Sales revenue,Expense,Liability,B
+110,Accounting,2,"Prepaid expense is an",Liability,Asset,Expense,Revenue,B
+111,Accounting,1,"Ledger is a book of",Original entry,Final entry,Trial,Audit,B
+112,Accounting,2,"Unearned revenue is a",Revenue,Asset,Liability,Expense,C
+113,Accounting,2,"Capital expenditure is",Daily expense,Long term asset cost,Short term liability,Owner drawing,B
+114,Accounting,3,"Goodwill is",Current asset,Intangible asset,Liability,Expense,B
+115,Accounting,2,"Bank reconciliation adjusts",Inventory,Book and bank balance,Depreciation,Sales,B
+116,Accounting,3,"EBIT stands for",Earnings Before Interest and Taxes,Estimated Balance Including Taxes,Earnings Before Inventory Turnover,Equity Before Interest and Tax,A
+117,Accounting,1,"Petty cash is",Revenue,Small cash fund,Equity,Expense,B
+118,Accounting,2,"Working capital equals",Assets plus Liabilities,Current Assets minus Current Liabilities,Revenue minus Expense,Assets minus Equity,B
+119,Accounting,2,"Trial balance totals should",Always differ,Always match,Mostly differ,Be random,B
+120,Accounting,3,"Debt to equity ratio equals",Debt over Equity,Equity over Debt,Debt plus Equity,Assets over Equity,A
+121,Physics,1,"Which is not a fundamental quantity",Mass,Length,Time,Velocity,D
+122,Physics,2,"Young modulus relates to",Stress and strain,Power and energy,Charge and voltage,Mass and force,A
+123,Physics,2,"Latent heat is heat at",Constant temperature,Constant pressure,Zero temperature,Variable pressure,A
+124,Chemistry,1,"Valence electrons are in",Inner shell,Outer shell,Nucleus,Core,B
+125,Chemistry,2,"Alloy is a",Compound,Mixture,Element,Isotope,B
+126,Computer Science,1,"CPU stands for",Central Processing Unit,Core Processing Utility,Central Power Unit,Control Processing Unit,A
+127,Computer Science,2,"DNS maps",IP to MAC,Name to IP,MAC to Name,Port to Name,B
+128,Accounting,3,"Return on assets equals",Net income over Total assets,Assets over Equity,Equity over Income,Income over Liability,A
